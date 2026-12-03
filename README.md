@@ -4,6 +4,10 @@ MASC 520 | Fall 2026 | Kaden Corrow-Webb
 
 For my final project in our course, I investigate whether explicit emphasis on the Mg²⁺-centered RbcL sequence environment improves the prediction of experimentally measured CO₂/O₂ specificity relative to broader sequence representations. My principal investigation uses an experimentally characterized reference structure, curated plant RuBisCO kinetics, PCA, grouped cross-validation, Ridge and Gaussian-process regression, and a PyTorch multilayer perceptron. Supplementary analyses evaluate radial neighborhoods, repeated position-count-matched distal controls, photosynthetic-category confounding, accession sensitivity, frozen ESM-2 embeddings, and a separate electrostatic-potential comparison.
 
+## Symposium Poster
+
+[Final Symposium Poster (PDF)](Docs/Symposium.pdf)
+
 ## Reproduction
 
 1. Open `P Analysis.ipynb` in Jupyter or Google Colab and run all cells. Public source files are retrieved automatically, and SHA-256 checksums are recorded in the output metadata. The archive `P Results.zip` is generated.
